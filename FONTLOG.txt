@@ -1,0 +1,57 @@
+FONTLOG for GrüeziRun semi-mono
+================================
+
+Basic font information
+----------------------
+GrüeziRun semi-mono is a proportional "semi-mono" typeface: it keeps the
+letterforms of a monospaced coding font but drops the padding that monospacing
+requires. It is a variable font with a weight axis (wght 100-800, Thin to
+ExtraBold), covering the same character set as JetBrains Mono.
+
+It is licensed under the SIL Open Font License, Version 1.1 (see OFL.txt).
+
+Heritage
+--------
+GrüeziRun semi-mono is a Modified Version of JetBrains Mono
+(https://github.com/JetBrains/JetBrainsMono), Copyright 2020 The JetBrains Mono
+Project Authors, designed by Philipp Nurullin and Konstantin Bulenkov and
+released by JetBrains under the SIL Open Font License, Version 1.1.
+JetBrains Mono declares no Reserved Font Name. GrüeziRun semi-mono is not
+affiliated with or endorsed by JetBrains or the JetBrains Mono authors.
+
+It was built from the upstream source file sources/JetBrainsMono.glyphs
+(upright only; the italics are not included).
+
+Modifications: Fritz Menzer. Implemented by Claude (Anthropic).
+
+ChangeLog
+---------
+2026-12-16 (version 0.201) Fritz Menzer
+- Kerning: quotes and apostrophes keep a minimum horizontal distance from
+  letters (fixes n’ in "isn’t" sitting too close).
+- Less extra room before commas.
+- Copyright holder for the modifications set to Fritz Menzer.
+
+2026-12-15 (version 0.200) Fritz Menzer
+- Renamed to GrüeziRun semi-mono; no longer flagged as monospaced.
+- Removed spacer serifs: i is a plain stem; j loses its top-left flag;
+  l loses its top-left flag but keeps its bottom curve.
+- Redrew f and t: left crossbar shortened to 50% of the original, right-hand
+  parts (crossbar, f's top terminal, t's bottom tail) shortened to 84%.
+  l's tail shortened to match.
+- Redrew r as a j rotated 180 degrees, hook raised to r height.
+- l and r share one advance width; f and t are wider only by their left bar.
+- Letters, punctuation and the word space respaced proportionally from their
+  outlines; e shifted slightly left within its advance; extra room after
+  opening quotes and before periods and commas.
+- Added class kerning for Latin letters and punctuation, including a
+  minimum-distance rule for lowercase pairs and tucking of periods and
+  commas under overhangs (r., T., F. ...).
+- Removed the coding ligatures (calt/liga). Figures, symbols, arrows and box
+  drawing characters keep their original 600-unit monospaced widths.
+- The build scripts in scripts/ reproduce the font from the upstream source.
+
+Acknowledgements
+----------------
+JetBrains Mono: JetBrains, Philipp Nurullin, Konstantin Bulenkov and the
+JetBrains Mono contributors.
